@@ -1,0 +1,36 @@
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+  max-width: 65ch;
+}
+
+.eyebrow {
+  color: var(--accent);
+  margin-bottom: var(--space-2);
+  font-weight: 600;
+}
+
+.left-asymmetric {
+  margin-inline-end: auto;
+  margin-inline-start: 0;
+}
+
+@media (min-width: 1024px) {
+  .left-asymmetric {
+    margin-inline-start: 0;
+    margin-inline-end: auto;
+  }
+}
+
+.lead {
+  color: var(--fg-muted);
+  max-width: 65ch;
+}
+
+@media (max-width: 767px) {
+  .heading {
+    margin-bottom: var(--space-7);
+  }
+}
